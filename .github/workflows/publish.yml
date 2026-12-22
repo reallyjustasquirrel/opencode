@@ -343,7 +343,7 @@ jobs:
           opencode-app-secret: ${{ secrets.OPENCODE_APP_SECRET }}
 
       - name: Build and upload artifacts
-        uses: tauri-apps/tauri-action@390cbe447412ced1303d35abe75287949e43437a
+        uses: tauri-apps/tauri-action@2bdb93444bec41549fade7826d20ae1631b599eb
         timeout-minutes: 60
         with:
           projectPath: packages/desktop
